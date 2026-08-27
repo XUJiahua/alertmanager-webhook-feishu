@@ -1,3 +1,5 @@
+
+
 # alertmanager-webhook-feishu
 
 ## 自定义机器人
@@ -45,6 +47,7 @@ Flags:
   -e, --email           if email supported, need feishu appid/secret for enabling
   -h, --help            help for server
   -p, --port int        server port (default 8000)
+  --split bool          if enabled, sending firing and resolved alerts in two notifications
 
 Global Flags:
   -v, --verbose   show verbose log
@@ -128,4 +131,3 @@ bots:
     	custom_path: /path/to/custom/path
 
 ```
-
