@@ -160,10 +160,10 @@ func mergeMap(left, right map[string]string) map[string]string {
 
 // field description may contain double quote, non printable chars
 func fixDescription(s string) string {
-	// feishu fix: clean non printable char
-	s = stringsx.Clean(s)
 	// feishu fix: unescape a string
 	s = fmt.Sprintf("%#v", s)
+	// feishu fix: clean non printable char
+	s = stringsx.Clean(s)
 	// remove prefix and suffix double quote, means we just unescape inner text
 	s = strings.TrimPrefix(s, "\"")
 	s = strings.TrimSuffix(s, "\"")
